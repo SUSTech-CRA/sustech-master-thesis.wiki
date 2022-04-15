@@ -1,5 +1,4 @@
-Welcome to the sustech-master-thesis wiki!
-
+常见问题汇总
 ## 嵌入字体的建议
 
 ### matplotlib 画图
