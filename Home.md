@@ -6,6 +6,8 @@
 1. 下载并使用 Adobe Acrobat Reader 打开 pdf；
 2. 右键 pdf 页面 -> 选择 “文档属性” -> 选择 “字体”；
 3. 查看字体是否被标记“已嵌入”。
+<img width="540" alt="image" src="https://user-images.githubusercontent.com/23000702/163656722-32f8ecad-d519-4dad-9c32-5ca77a1e36e3.png">
+
 
 ### matplotlib 画图
 此外，我发现如果插入 matplotlib 生成的矢量图（eps/pdf），默认字体类型是 Type3，在 Adobe reader 中不会显示被嵌入。建议使用已经嵌入字体的 pdf 类型插入矢量图，避免画图环境和编译环境不同导致字体嵌入失败。而不再推荐使用 eps 插入矢量图，并且 eps 编译时更慢；如果能画图环境和编译环境相同，且使用了 Type1 类型字体，依然可以保证 eps 被插入到论文中时正确嵌入字体。
