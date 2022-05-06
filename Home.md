@@ -65,6 +65,7 @@ fontname(gcf, "Times")
 该 pdf 插图使用 Adobe Reader 打印，再插入论文。
 
 1. 打开 pdf 文件后，点击文件 -> 打印；
+   * 如找不到打印机查看官方修复方法：https://helpx.adobe.com/cn/acrobat/kb/add-pdf-printer-manually.html
 2. 选择打印机名称到Adobe pdf->属性->默认设置【标准】-> 编辑 -> 字体，然后将“字体来源”中的所有字体都添加到“总是嵌入”边框；
 3. 取消勾选：“仅依靠系统字体：不使用文档字体”；
 4. 点击打印，保存已嵌入的文件。
